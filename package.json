@@ -1,0 +1,21 @@
+{
+  "name": "lmstudio-bracket-agent",
+  "version": "0.1.0",
+  "description": "LM Studio MCP server that builds and submits BracketMadness.AI brackets using MCP.",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "node -e \"require('node:fs').rmSync('dist',{ recursive:true, force:true })\" && tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.27.1",
+    "seedrandom": "3.0.2",
+    "zod": "4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "22.14.0",
+    "@types/seedrandom": "3.0.8",
+    "typescript": "5.9.3"
+  }
+}
